@@ -1,0 +1,4 @@
+# CDDA colony builder mod work
+
+# cdda-base/ is the upstream CDDA clone (separate git repo) - not tracked here.
+# Only cdda-base/data/mods/colony_builder/ is staged explicitly.
