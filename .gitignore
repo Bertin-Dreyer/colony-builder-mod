@@ -2,3 +2,6 @@
 
 # cdda-base/ is the upstream CDDA clone (separate git repo) - not tracked here.
 # Only cdda-base/data/mods/colony_builder/ is staged explicitly.
+
+# Kilo agent-manager config / session state - not part of the mod.
+.kilo/
