@@ -1,0 +1,14 @@
+[
+  {
+    "//": "Colony Builder - placeholder items (furniture, storage, colony board).",
+    "//": "Reuse vanilla item prototypes where possible; add only colony-specific furniture.",
+    "id": "colony_board",
+    "type": "furniture",
+    "name": { "str": "colony board" },
+    "description": "A bulletin board used to manage colony roles and missions.",
+    "symbol": "#",
+    "color": "light_gray",
+    "material": [ "wood" ],
+    "bash": 2,
+    "move": 12
+  }

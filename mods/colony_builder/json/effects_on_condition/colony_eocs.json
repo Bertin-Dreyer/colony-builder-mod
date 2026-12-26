@@ -1,0 +1,11 @@
+[
+  {
+    "//": "Colony Builder - placeholder EOC definitions.",
+    "//": "Effect-on-condition definitions used to persist role state and gate role assignment.",
+    "//": "See COLONY_BUILDER_NPC_JOB_ASSIGNMENT_DESIGN.md at the project root.",
+    "id": "EOC_COLONY_PLACEHOLDER",
+    "type": "effect_on_condition",
+    "recurrence": 0,
+    "condition": { "false": true },
+    "effect": []
+  }

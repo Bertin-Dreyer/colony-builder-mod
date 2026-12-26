@@ -1,0 +1,13 @@
+[
+  {
+    "//": "Colony Builder - placeholder dialogue topic scaffold.",
+    "//": "All colony dialogue is additive talk_topic definitions in the COLONY_ namespace.",
+    "//": "See COLONY_BUILDER_NPC_JOB_ASSIGNMENT_DESIGN.md at the project root for the full flow design.",
+    "id": "TALK_COLONY_ROOT",
+    "type": "talk_topic",
+    "dynamic_line": "What shall I have you do, boss?",
+    "responses": [
+      { "text": "Open the colony board.", "topic": "TALK_COLONY_BOARD" },
+      { "text": "Never mind.", "topic": "TALK_NONE" }
+    ]
+  }

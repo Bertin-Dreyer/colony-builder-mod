@@ -1,0 +1,13 @@
+[
+  {
+    "type": "MOD_INFO",
+    "id": "colony_builder",
+    "name": "Colony Builder",
+    "authors": [ "Kilo" ],
+    "description": "Colony sim expansion on the CDDA camp/basecamp system. Survivor camps with life: role assignment, interfaction interaction, territory, and autonomous colonist activity mapped onto existing engine activities.",
+    "category": "content",
+    "dependencies": [ "dda" ],
+    "version": "0.1.0",
+    "obsolete": false
+  }
+]
